@@ -79,7 +79,7 @@ Run the notebooks in order from the `notebooks/` folder. Notebook 01 creates `da
 Significance level α = 0.05 for both tests.
 
 1. **Hypothesis 1: one-sided two-proportion z-test.**
-   - H₀: p_late ≤ p_early; H₁: p_late > p_early, with early < 12:00 and late ≥ 12:00.
+   - H₀: p_late = p_early; H₁: p_late > p_early, with early < 12:00 and late ≥ 12:00.
    - Reject H₀ if Z > 1.645.
    - Report: group sizes, rates, Z, p-value, and the difference in rates with its 95% CI.
 2. **Hypothesis 2: Pearson chi-squared test** on the weekday × complication table (5 × 2).
