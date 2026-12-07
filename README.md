@@ -31,7 +31,11 @@ Run the notebooks in order from the `notebooks/` folder. Notebook 01 creates `da
 
 ## Dataset
 
-`data/surgery_timing.xlsx` has 32,001 surgeries and 25 variables:
+`data/surgery_timing.xlsx` has 32,001 surgeries and 25 variables.
+
+**Source:** the “Surgery Timing” dataset: elective general surgery patients at Cleveland Clinic (2005–2010), from the study by Sessler et al., *Anesthesia & Analgesia* 2011, 113:1423–8. Contributed by Amy Nowacki and available at <https://causeweb.org/tshs/surgery-timing/> (licence CC BY-NC-SA 4.0).
+
+Variables:
 
 - **Patient:** age, gender, race, ASA status, BMI, 8 baseline comorbidities, Charlson index.
 - **Risk:** patient risk scores (`mortality_rsi`, `complication_rsi`) and the average outcome rate of each procedure type (`ccsMort30Rate`, `ccsComplicationRate`).
