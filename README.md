@@ -86,5 +86,6 @@ Significance level α = 0.05 for both tests.
    - H₀: the complication rate is the same on every weekday.
    - df = 4; reject H₀ if χ² > 9.488.
    - Report: observed and expected counts, χ², p-value, Cramér's V and the rate for each weekday.
+   - Result: χ² = 33.67, df = 4, p = 8.7 × 10⁻⁷, so H₀ is rejected. Cramér's V = 0.032 (very weak association). Rates range from 11.6% (Tue) to 14.8% (Wed). Figure: `figures/03_chi2.png`.
 
 The data is observational and the tests do not adjust for patient risk, so the results show associations, not causal effects.
