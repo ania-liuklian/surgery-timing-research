@@ -10,12 +10,11 @@ surgery-timing-research/
 |-- data/
 |   |-- cleaned_data.csv          # output of notebook 01
 |   `-- surgery_timing.xlsx
-|-- figures/                    # plots saved by notebook 02
+|-- figures/                    # plots 
 |-- notebooks/
 |   |-- 01_data_preparation.ipynb
 |   |-- 02_descriptive_statistics.ipynb
-|   |-- 03_hypothesis_testing.ipynb   # z-test and chi-squared test (in progress)
-|   `-- 04_regression.ipynb           # not part of the research plan (empty)
+|   `-- 03_hypothesis_testing.ipynb   # z-test and chi-squared test
 |-- .gitignore
 |-- README.md
 `-- requirements.txt
